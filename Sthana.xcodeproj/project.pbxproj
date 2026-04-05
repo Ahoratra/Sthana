@@ -10,14 +10,30 @@
 		573C6A832F817EB100FA1831 /* FlyingFox in Frameworks */ = {isa = PBXBuildFile; productRef = 573C6A822F817EB100FA1831 /* FlyingFox */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		573C6A932F81F08100FA1831 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 573C6A6B2F817E9000FA1831 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 573C6A722F817E9000FA1831;
+			remoteInfo = Sthana;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		573C6A732F817E9000FA1831 /* Sthana.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sthana.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		573C6A8F2F81F08100FA1831 /* SthanaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SthanaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		573C6A752F817E9000FA1831 /* Sthana */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Sthana;
+			sourceTree = "<group>";
+		};
+		573C6A902F81F08100FA1831 /* SthanaTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SthanaTests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -31,6 +47,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		573C6A8C2F81F08100FA1831 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -38,6 +61,7 @@
 			isa = PBXGroup;
 			children = (
 				573C6A752F817E9000FA1831 /* Sthana */,
+				573C6A902F81F08100FA1831 /* SthanaTests */,
 				573C6A742F817E9000FA1831 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -46,6 +70,7 @@
 			isa = PBXGroup;
 			children = (
 				573C6A732F817E9000FA1831 /* Sthana.app */,
+				573C6A8F2F81F08100FA1831 /* SthanaTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -76,6 +101,29 @@
 			productReference = 573C6A732F817E9000FA1831 /* Sthana.app */;
 			productType = "com.apple.product-type.application";
 		};
+		573C6A8E2F81F08100FA1831 /* SthanaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 573C6A952F81F08100FA1831 /* Build configuration list for PBXNativeTarget "SthanaTests" */;
+			buildPhases = (
+				573C6A8B2F81F08100FA1831 /* Sources */,
+				573C6A8C2F81F08100FA1831 /* Frameworks */,
+				573C6A8D2F81F08100FA1831 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				573C6A942F81F08100FA1831 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				573C6A902F81F08100FA1831 /* SthanaTests */,
+			);
+			name = SthanaTests;
+			packageProductDependencies = (
+			);
+			productName = SthanaTests;
+			productReference = 573C6A8F2F81F08100FA1831 /* SthanaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -88,6 +136,10 @@
 				TargetAttributes = {
 					573C6A722F817E9000FA1831 = {
 						CreatedOnToolsVersion = 26.3;
+					};
+					573C6A8E2F81F08100FA1831 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 573C6A722F817E9000FA1831;
 					};
 				};
 			};
@@ -109,12 +161,20 @@
 			projectRoot = "";
 			targets = (
 				573C6A722F817E9000FA1831 /* Sthana */,
+				573C6A8E2F81F08100FA1831 /* SthanaTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		573C6A712F817E9000FA1831 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		573C6A8D2F81F08100FA1831 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -131,7 +191,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		573C6A8B2F81F08100FA1831 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		573C6A942F81F08100FA1831 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 573C6A722F817E9000FA1831 /* Sthana */;
+			targetProxy = 573C6A932F81F08100FA1831 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		573C6A7C2F817E9100FA1831 /* Debug */ = {
@@ -338,6 +413,46 @@
 			};
 			name = Release;
 		};
+		573C6A962F81F08100FA1831 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PX3SYTPBGL;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.ahoratra.SthanaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Sthana.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Sthana";
+			};
+			name = Debug;
+		};
+		573C6A972F81F08100FA1831 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PX3SYTPBGL;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.ahoratra.SthanaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Sthana.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Sthana";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -355,6 +470,15 @@
 			buildConfigurations = (
 				573C6A7F2F817E9100FA1831 /* Debug */,
 				573C6A802F817E9100FA1831 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		573C6A952F81F08100FA1831 /* Build configuration list for PBXNativeTarget "SthanaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				573C6A962F81F08100FA1831 /* Debug */,
+				573C6A972F81F08100FA1831 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
